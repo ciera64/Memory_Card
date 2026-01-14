@@ -1,0 +1,1 @@
+Aplikasi ini adalah Quiz Game interaktif berbasis desktop yang dibuat dengan Python dan PyQt5. Program ini menggunakan sistem logic-switching untuk menampilkan pertanyaan seputar pop culture secara acak, memverifikasi jawaban benar melalui QRadioButton, dan mengelola transisi antar soal menggunakan sistem layout dinamis serta objek kelas Question.
